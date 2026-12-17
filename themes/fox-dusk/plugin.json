@@ -1,0 +1,16 @@
+{
+  "id": "fox-dusk",
+  "name": "Fox Dusk",
+  "description": "Warm dusk palette for Centfox",
+  "version": "0.1.0",
+  "author": "Centfox",
+  "pluginApiVersion": "^2.20.0",
+  "defaultLocale": "en",
+  "themes": [
+    {
+      "id": "dusk",
+      "label": "Dusk",
+      "path": "themes/dusk.json"
+    }
+  ]
+}
