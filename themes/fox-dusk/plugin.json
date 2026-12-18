@@ -1,8 +1,8 @@
 {
   "id": "fox-dusk",
   "name": "Fox Dusk",
-  "description": "Warm dusk palette for Centfox",
-  "version": "0.1.0",
+  "description": "Warm dusk and dawn palettes for Centfox",
+  "version": "0.2.0",
   "author": "Centfox",
   "pluginApiVersion": "^2.20.0",
   "defaultLocale": "en",
@@ -11,6 +11,23 @@
       "id": "dusk",
       "label": "Dusk",
       "path": "themes/dusk.json"
+    },
+    {
+      "id": "dawn",
+      "label": "Dawn",
+      "path": "themes/dawn.json"
+    }
+  ],
+  "backgrounds": [
+    {
+      "id": "dusk-hills",
+      "label": "Dusk Hills",
+      "image": {
+        "light": "images/dusk-light.svg",
+        "dark": "images/dusk-dark.svg"
+      },
+      "fit": "cover",
+      "opacity": 0.55
     }
   ]
 }
